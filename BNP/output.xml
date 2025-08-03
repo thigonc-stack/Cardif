@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.1 (Python 3.13.5 on win32)" generated="2025-08-03T13:55:34.683818" rpa="false" schemaversion="5">
+<suite id="s1" name="Finalizacao Compra" source="c:\Users\thiag\Projetos\BNP\src\test\resources\tests\finalizacao_compra.robot">
+<kw name="Abrir Navegador" owner="web_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:35.051978" level="INFO">Opening browser 'chrome' to base url 'https://demoblaze.com/'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-03T13:55:35.051696" elapsed="2.308599"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-03T13:55:37.360599" elapsed="0.037198"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-08-03T13:55:37.398239" elapsed="0.000511"/>
+</kw>
+<status status="PASS" start="2025-08-03T13:55:35.051094" elapsed="2.347919"/>
+</kw>
+<test id="s1-t1" name="Usuário inclui produto no carrinho" line="9">
+<kw name="Clicar em Log in" owner="web_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:37.401187" level="INFO">Clicking element 'id=login2'.</msg>
+<arg>id=login2</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:55:37.400681" elapsed="1.062164"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-08-03T13:55:39.463991" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-08-03T13:55:38.463113" elapsed="1.001144"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:39.464762" level="INFO">Typing text 'qwert369' into text field 'id=loginusername'.</msg>
+<arg>id=loginusername</arg>
+<arg>${usuario}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:55:39.464458" elapsed="1.591069"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:41.056820" level="INFO">Typing text 'senha123' into text field 'id=loginpassword'.</msg>
+<arg>id=loginpassword</arg>
+<arg>${senha}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:55:41.056155" elapsed="1.583991"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:42.641279" level="INFO">Clicking button 'xpath=//button[text()='Log in']'.</msg>
+<arg>xpath=//button[text()='Log in']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:55:42.640586" elapsed="2.595632"/>
+</kw>
+<arg>qwert369</arg>
+<arg>senha123</arg>
+<status status="PASS" start="2025-08-03T13:55:37.400224" elapsed="7.836331"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:46.002423" level="INFO">Current page contains element 'id=logout2'.</msg>
+<arg>id=logout2</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-08-03T13:55:45.237605" elapsed="0.765810"/>
+</kw>
+<kw name="Buscar Produto" owner="web_keywords">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:47.021296" level="INFO">Current page contains text 'Samsung galaxy s6'.</msg>
+<arg>${produto}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-08-03T13:55:46.004703" elapsed="1.016889"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:47.022027" level="INFO">Clicking link 'Samsung galaxy s6'.</msg>
+<arg>${produto}</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:55:47.021776" elapsed="1.935522"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:49.978202" level="INFO">Current page contains text 'Samsung galaxy s6'.</msg>
+<arg>${produto}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-08-03T13:55:48.957907" elapsed="1.020709"/>
+</kw>
+<arg>Samsung galaxy s6</arg>
+<status status="PASS" start="2025-08-03T13:55:46.004161" elapsed="3.974682"/>
+</kw>
+<kw name="Adicionar Produto ao Carrinho" owner="web_keywords">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-08-03T13:55:50.981030" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-08-03T13:55:49.980303" elapsed="1.001173"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:50.982257" level="INFO">Clicking link 'xpath=//a[text()='Add to cart']'.</msg>
+<arg>xpath=//a[text()='Add to cart']</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:55:50.981823" elapsed="1.583364"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-08-03T13:55:53.566636" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-08-03T13:55:52.565461" elapsed="1.001727"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:53.568125" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>accept</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-08-03T13:55:53.567642" elapsed="1.513192"/>
+</kw>
+<status status="PASS" start="2025-08-03T13:55:49.979819" elapsed="5.101468"/>
+</kw>
+<kw name="Finalizar Compra" owner="web_keywords">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:55.083781" level="INFO">Clicking link 'Cart'.</msg>
+<arg>Cart</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:55:55.083378" elapsed="1.938461"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:55:57.022976" level="INFO">Clicking button 'xpath=//button[text()='Place Order']'.</msg>
+<arg>xpath=//button[text()='Place Order']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:55:57.022424" elapsed="2.602385"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=name</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-03T13:55:59.625268" elapsed="1.028539"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:56:00.655060" level="INFO">Typing text 'Teste Nome' into text field 'id=name'.</msg>
+<arg>id=name</arg>
+<arg>Teste Nome</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:56:00.654440" elapsed="1.594970"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:56:02.250501" level="INFO">Typing text 'Brasil' into text field 'id=country'.</msg>
+<arg>id=country</arg>
+<arg>Brasil</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:56:02.249881" elapsed="1.587193"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:56:03.838334" level="INFO">Typing text 'São Paulo' into text field 'id=city'.</msg>
+<arg>id=city</arg>
+<arg>São Paulo</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:56:03.837711" elapsed="1.588669"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:56:05.427673" level="INFO">Typing text '1234567890123456' into text field 'id=card'.</msg>
+<arg>id=card</arg>
+<arg>1234567890123456</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:56:05.427029" elapsed="1.591942"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:56:07.020232" level="INFO">Typing text '12' into text field 'id=month'.</msg>
+<arg>id=month</arg>
+<arg>12</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:56:07.019598" elapsed="1.590349"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:56:08.610738" level="INFO">Typing text '2025' into text field 'id=year'.</msg>
+<arg>id=year</arg>
+<arg>2025</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:56:08.610354" elapsed="1.585384"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:56:10.196924" level="INFO">Clicking button 'xpath=//button[text()='Purchase']'.</msg>
+<arg>xpath=//button[text()='Purchase']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:56:10.196358" elapsed="2.615976"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>xpath=//h2[text()='Thank you for your purchase!']</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-08-03T13:56:12.812874" elapsed="0.513207"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-03T13:56:13.327305" level="INFO">Clicking button 'xpath=//button[text()='OK']'.</msg>
+<arg>xpath=//button[text()='OK']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-03T13:56:13.326707" elapsed="3.013678"/>
+</kw>
+<status status="PASS" start="2025-08-03T13:55:55.082689" elapsed="21.258296"/>
+</kw>
+<status status="PASS" start="2025-08-03T13:55:37.399243" elapsed="38.943001"/>
+</test>
+<kw name="Fechar Navegador" owner="web_keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-03T13:56:16.344940" elapsed="2.637122"/>
+</kw>
+<status status="PASS" start="2025-08-03T13:56:16.344467" elapsed="2.638090"/>
+</kw>
+<status status="PASS" start="2025-08-03T13:55:34.688000" elapsed="44.294775"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Finalizacao Compra" id="s1" pass="1" fail="0" skip="0">Finalizacao Compra</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
