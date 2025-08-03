@@ -21,15 +21,20 @@
             <version>${jython.version}</version>
         </dependency>
 		 <dependency>
-        <groupId>org.robotframework</groupId>
-        <artifactId>robotframework</artifactId>
-        <version>4.0.3</version>
-    </dependency>
-    <dependency>
-        <groupId>org.python</groupId>
-        <artifactId>jython-standalone</artifactId>
-        <version>2.7.2</version>
-    </dependency>
+            <groupId>org.robotframework</groupId>
+            <artifactId>robotframework</artifactId>
+            <version>4.0.3</version>
+        </dependency>
+        <dependency>
+            <groupId>org.python</groupId>
+            <artifactId>jython-standalone</artifactId>
+            <version>2.7.2</version>
+        </dependency>
+        <dependency>
+            <groupId>com.github.marketsquare</groupId>
+            <artifactId>robotframework-httprequestlibrary</artifactId>
+            <version>0.0.19</version>
+        </dependency>
     </dependencies>
 
     <build>
@@ -47,6 +52,10 @@
                     </execution>
                 </executions>
                 <configuration>
+                    <testCasesDirectory>resources/api_tests</testCasesDirectory>
+                    <includes>
+                        <include>*.robot</include>
+                    </includes>
                     <mainClass>org.python.util.jython</mainClass>
                     <arguments>
                         <argument>src/test/resources/tests/exemplo.robot</argument>
@@ -54,6 +63,14 @@
                 </configuration>
             </plugin>
         </plugins>
+        <resources>
+        <resource>
+            <directory>libs</directory>
+            <includes>
+                <include>*.jar</include>
+            </includes>
+        </resource>
+    </resources>
     </build>
 </project>
 

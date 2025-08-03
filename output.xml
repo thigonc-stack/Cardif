@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.1 (Python 3.13.5 on win32)" generated="2025-08-03T15:40:45.917244" rpa="false" schemaversion="5">
+<suite id="s1" name="Reqres Tests" source="c:\Users\thiag\Projetos\BNP\Cardif\BNP\src\test\resources\API_tests\reqres_tests.robot">
+<kw name="Create Session" type="SETUP">
+<msg time="2025-08-03T15:40:45.945049" level="FAIL">No keyword with name 'Create Session' found.</msg>
+<arg>reqres</arg>
+<arg>https://reqres.in/api</arg>
+<status status="FAIL" start="2025-08-03T15:40:45.944844" elapsed="0.001184">No keyword with name 'Create Session' found.</status>
+</kw>
+<test id="s1-t1" name="Autenticação Incorreta - Sem Parâmetro" line="11">
+<tag>negative</tag>
+<status status="FAIL" start="2025-08-03T15:40:45.946315" elapsed="0.000903">Parent suite setup failed:
+No keyword with name 'Create Session' found.</status>
+</test>
+<status status="FAIL" start="2025-08-03T15:40:45.922115" elapsed="0.026442">Suite setup failed:
+No keyword with name 'Create Session' found.</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">negative</stat>
+</tag>
+<suite>
+<stat name="Reqres Tests" id="s1" pass="0" fail="1" skip="0">Reqres Tests</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-08-03T15:40:45.941232" level="ERROR">Error in file 'c:\Users\thiag\Projetos\BNP\Cardif\BNP\src\test\resources\API_tests\reqres_tests.robot' on line 2: Importing library 'HttpRequestLibrary' failed: ModuleNotFoundError: No module named 'HttpRequestLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  c:\Users\thiag\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_debug_adapter
+  C:\Users\thiag\Projetos\BNP\Cardif
+  c:\Users\thiag\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src
+  c:\Users\thiag\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored
+  C:\Users\thiag\AppData\Local\Programs\Python\Python313\python313.zip
+  C:\Users\thiag\AppData\Local\Programs\Python\Python313\DLLs
+  C:\Users\thiag\AppData\Local\Programs\Python\Python313\Lib
+  C:\Users\thiag\AppData\Local\Programs\Python\Python313
+  C:\Users\thiag\AppData\Local\Programs\Python\Python313\Lib\site-packages
+  C:\Users\thiag\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32
+  C:\Users\thiag\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32\lib
+  C:\Users\thiag\AppData\Local\Programs\Python\Python313\Lib\site-packages\Pythonwin</msg>
+</errors>
+</robot>
